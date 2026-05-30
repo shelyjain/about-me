@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import heroPhoto from '/assets/hero_photo.jpg';
 
 const Hero = () => {
   return (
@@ -91,7 +92,7 @@ const Hero = () => {
           }}
         >
           <img 
-            src="/assets/hero_photo.jpg" 
+            src={heroPhoto} 
             alt="Shely Jain" 
             style={{ width: '100%', height: '80%', objectFit: 'cover' }} 
           />

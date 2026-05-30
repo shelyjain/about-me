@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import gtcPhoto from '/assets/gtc_photo.jpg';
 
 const About = () => {
   return (
@@ -86,7 +87,7 @@ const About = () => {
           >
             <div className="tape tape-top-right"></div>
             <img 
-              src="/assets/gtc_photo.jpg" 
+              src={gtcPhoto} 
               alt="NVIDIA GTC 2025" 
               style={{ width: '100%', height: '400px', objectFit: 'cover' }} 
             />
